@@ -1,0 +1,52 @@
+
+# Maven
+target/
+build/
+
+# Maven Wrapper - preserve wrapper files
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Test reports and results
+allure-results/
+allure-report/
+test-output/
+test-results/
+
+# Playwright artifacts
+playwright/.auth/
+*.trace.zip
